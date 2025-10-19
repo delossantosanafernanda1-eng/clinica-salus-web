@@ -1,0 +1,52 @@
+/* Variables CSS para facilitar la gestión de colores de la clínica */
+:root {
+    --primary-color: #007bff; /* Azul primario (Bootstrap) */
+    --success-color: #28a745; /* Verde (Salud) */
+    --bg-light: #f8f9fa;
+    --text-dark: #212529;
+}
+
+/* Estilos Generales y Navbar */
+body {
+    font-family: Arial, sans-serif;
+    padding-top: 56px; /* Para que el contenido no quede detrás del navbar fijo */
+}
+.navbar {
+    border-bottom: 3px solid var(--success-color);
+}
+
+/* Header (Hero) */
+.masthead {
+    /* Fondo con una imagen de salud o gradiente */
+    background: linear-gradient(rgba(0, 123, 255, 0.7), rgba(40, 167, 69, 0.7)), url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR61j-sT3P4R-X2hF0S8k8C2p7Q5J7Q6x6p5w&s') no-repeat center center;
+    background-size: cover;
+    min-height: 100vh;
+}
+
+/* Títulos de Sección */
+.display-4 {
+    border-bottom: 2px solid var(--primary-color);
+    display: inline-block;
+    padding-bottom: 10px;
+}
+
+/* Estilo de Tarjetas de Servicios y Médicos */
+.card {
+    transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+    border: none;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15) !important;
+}
+
+/* Ajustes Responsivos para el Hero */
+@media (max-width: 768px) {
+    .masthead .display-1 {
+        font-size: 2.5rem;
+    }
+    .masthead .lead {
+        font-size: 1rem;
+    }
+}
